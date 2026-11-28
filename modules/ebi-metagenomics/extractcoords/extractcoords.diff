@@ -1,5 +1,14 @@
 Changes in component 'ebi-metagenomics/extractcoords'
-'modules/ebi-metagenomics/extractcoords/environment.yml' is unchanged
+Changes in 'extractcoords/environment.yml':
+--- modules/ebi-metagenomics/extractcoords/environment.yml
++++ modules/ebi-metagenomics/extractcoords/environment.yml
+@@ -4,4 +4,4 @@
+   - conda-forge
+   - bioconda
+ dependencies:
+-  - "bioconda::mgnify-pipelines-toolkit=1.2.11"
++  - "bioconda::mgnify-pipelines-toolkit=1.5.7"
+
 'modules/ebi-metagenomics/extractcoords/meta.yml' is unchanged
 Changes in 'extractcoords/main.nf':
 --- modules/ebi-metagenomics/extractcoords/main.nf
