@@ -2,7 +2,7 @@ process SANNTIS_SUMMARY {
     tag "${meta.id}"
     label 'process_low'
 
-    container "microbiome-informatics/mgnify-pipelines-toolkit:1.2.0--htslib"
+    container "microbiome-informatics/mgnify-pipelines-toolkit:1.5.10-htslib"
 
     input:
     tuple val(meta), path(sanntis_gff)
