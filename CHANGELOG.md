@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [6.1.1] - 2026-12-22
+
+## Fixed
+
+- Restored missing descriptions for hybrid MIBiG classes in the SanntiS study summary ([PR #86](https://github.com/EBI-Metagenomics/assembly-analysis-pipeline/pull/86)).
+
 ## [6.1.0] - 2026-11-10
 
 ### Added
