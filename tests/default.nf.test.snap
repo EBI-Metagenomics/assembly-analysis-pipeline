@@ -189,7 +189,7 @@
                     "SanntiS": "0.9.6"
                 },
                 "SANNTIS_SUMMARY": {
-                    "mgnify-pipelines-toolkit": "1.2.0"
+                    "mgnify-pipelines-toolkit": "1.5.9"
                 },
                 "SEQKIT_GREP": {
                     "seqkit": "2.9.0"
@@ -535,7 +535,7 @@
                 "qc_failed_assemblies.csv:md5,3292564aa6122920901d9bb724447ad4"
             ]
         ],
-        "timestamp": "2026-11-18T16:02:27.778135187",
+        "timestamp": "2026-12-22T03:09:31.62049731",
         "meta": {
             "nf-test": "0.9.5",
             "nextflow": "26.04.0"
