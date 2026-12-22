@@ -65,7 +65,7 @@ template:
     protein function prediction, and identifies metabolic pathways and biosynthetic
     gene clusters.
   author: mberacochea
-  version: 6.1.0
+  version: 6.1.1
   force: true
   outdir: .
   skip_features:
