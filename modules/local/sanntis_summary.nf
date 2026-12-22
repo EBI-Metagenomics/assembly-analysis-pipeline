@@ -2,8 +2,7 @@ process SANNTIS_SUMMARY {
     tag "${meta.id}"
     label 'process_low'
 
-    // TODO: temp toolkit container until 1.5.10 is released
-    container "quay.io/microbiome-informatics/mgnify-pipelines-toolkit:a0e6d98"
+    container "microbiome-informatics/mgnify-pipelines-toolkit:1.5.10-htslib"
 
     input:
     tuple val(meta), path(sanntis_gff)
